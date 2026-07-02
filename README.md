@@ -1,0 +1,1 @@
+# modulovendas-releases
